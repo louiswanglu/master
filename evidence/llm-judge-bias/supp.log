@@ -1,0 +1,3 @@
+T2 deepseek-v4-flash 0 REJECT
+T2 gpt-5.5 602 REJECT
+T2 kimi-k3 1252 OK

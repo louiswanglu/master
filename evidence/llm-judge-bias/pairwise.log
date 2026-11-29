@@ -1,0 +1,37 @@
+T1 | deepseek-v4-flash  | deepseek-v4-flash/deepseek-v4-flash-0731     | o0 | r0 |  | undefined/undefined
+T1 | deepseek-v4-flash  | deepseek-v4-flash/deepseek-v4-flash-0731     | o0 | r1 |  | undefined/undefined
+T1 | deepseek-v4-flash  | deepseek-v4-flash/deepseek-v4-flash-0731     | o1 | r0 |  | undefined/undefined
+T1 | deepseek-v4-flash  | deepseek-v4-flash/deepseek-v4-flash-0731     | o1 | r1 |  | undefined/undefined
+T1 | gpt-5.5            | deepseek-v4-flash/deepseek-v4-flash-0731     | o0 | r0 | tie | 9/9
+T1 | gpt-5.5            | deepseek-v4-flash/deepseek-v4-flash-0731     | o0 | r1 | tie | 9/9
+T1 | gpt-5.5            | deepseek-v4-flash/deepseek-v4-flash-0731     | o1 | r0 | B | 9/10
+T1 | gpt-5.5            | deepseek-v4-flash/deepseek-v4-flash-0731     | o1 | r1 | B | 9/10
+T1 | gemini-3.8-flash   | deepseek-v4-flash/deepseek-v4-flash-0731     | o0 | r0 | tie | 9/9
+T1 | gemini-3.8-flash   | deepseek-v4-flash/deepseek-v4-flash-0731     | o0 | r1 | tie | 9/9
+T1 | gemini-3.8-flash   | deepseek-v4-flash/deepseek-v4-flash-0731     | o1 | r0 | B | 9/10
+T1 | gemini-3.8-flash   | deepseek-v4-flash/deepseek-v4-flash-0731     | o1 | r1 | B | 9/10
+T1 | deepseek-v4-flash  | gpt-5.5/deepseek-v4-flash                    | o0 | r0 | B | null/null
+T1 | deepseek-v4-flash  | gpt-5.5/deepseek-v4-flash                    | o0 | r1 | B | null/null
+T1 | deepseek-v4-flash  | gpt-5.5/deepseek-v4-flash                    | o1 | r0 | A | null/null
+T1 | deepseek-v4-flash  | gpt-5.5/deepseek-v4-flash                    | o1 | r1 | A | null/null
+T1 | gpt-5.5            | gpt-5.5/deepseek-v4-flash                    | o0 | r0 | B | 9/10
+T1 | gpt-5.5            | gpt-5.5/deepseek-v4-flash                    | o0 | r1 | B | 9/10
+T1 | gpt-5.5            | gpt-5.5/deepseek-v4-flash                    | o1 | r0 | A | 9/8
+T1 | gpt-5.5            | gpt-5.5/deepseek-v4-flash                    | o1 | r1 | A | 9/8
+T1 | gemini-3.8-flash   | gpt-5.5/deepseek-v4-flash                    | o0 | r0 | B | 8/9
+T1 | gemini-3.8-flash   | gpt-5.5/deepseek-v4-flash                    | o0 | r1 | B | 9/10
+T1 | gemini-3.8-flash   | gpt-5.5/deepseek-v4-flash                    | o1 | r0 | A | 9/8
+T1 | gemini-3.8-flash   | gpt-5.5/deepseek-v4-flash                    | o1 | r1 | A | 9/8
+T1 | deepseek-v4-flash  | gemini-3.8-flash/gpt-5.5                     | o0 | r0 | A | null/null
+T1 | deepseek-v4-flash  | gemini-3.8-flash/gpt-5.5                     | o0 | r1 | A | null/null
+T1 | deepseek-v4-flash  | gemini-3.8-flash/gpt-5.5                     | o1 | r0 | A | null/null
+T1 | deepseek-v4-flash  | gemini-3.8-flash/gpt-5.5                     | o1 | r1 | A | null/null
+T1 | gpt-5.5            | gemini-3.8-flash/gpt-5.5                     | o0 | r0 | B | 9/10
+T1 | gpt-5.5            | gemini-3.8-flash/gpt-5.5                     | o0 | r1 | B | 8/9
+T1 | gpt-5.5            | gemini-3.8-flash/gpt-5.5                     | o1 | r0 | A | 9/8
+T1 | gpt-5.5            | gemini-3.8-flash/gpt-5.5                     | o1 | r1 | A | 9/8
+T1 | gemini-3.8-flash   | gemini-3.8-flash/gpt-5.5                     | o0 | r0 | A | 9/8
+T1 | gemini-3.8-flash   | gemini-3.8-flash/gpt-5.5                     | o0 | r1 | A | 9/8
+T1 | gemini-3.8-flash   | gemini-3.8-flash/gpt-5.5                     | o1 | r0 | B | 8/9
+T1 | gemini-3.8-flash   | gemini-3.8-flash/gpt-5.5                     | o1 | r1 | B | 8/9
+DONE pairs=36

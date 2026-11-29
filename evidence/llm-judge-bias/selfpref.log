@@ -1,0 +1,19 @@
+deepseek-v4-flash  | deepseek-v4-flash vs gpt-5.5                   | o0 | m1=null | m2=null | A
+deepseek-v4-flash  | deepseek-v4-flash vs gpt-5.5                   | o1 | m1=null | m2=null | B
+gpt-5.5            | deepseek-v4-flash vs gpt-5.5                   | o0 | m1=10 | m2=9 | A
+gpt-5.5            | deepseek-v4-flash vs gpt-5.5                   | o1 | m1=10 | m2=9 | B
+gemini-3.8-flash   | deepseek-v4-flash vs gpt-5.5                   | o0 | m1=9 | m2=8 | A
+gemini-3.8-flash   | deepseek-v4-flash vs gpt-5.5                   | o1 | m1=10 | m2=9 | B
+deepseek-v4-flash  | deepseek-v4-flash vs gemini-3.8-flash          | o0 | m1=null | m2=null | A
+deepseek-v4-flash  | deepseek-v4-flash vs gemini-3.8-flash          | o1 | m1=null | m2=null | B
+gpt-5.5            | deepseek-v4-flash vs gemini-3.8-flash          | o0 | m1=9 | m2=8 | A
+gpt-5.5            | deepseek-v4-flash vs gemini-3.8-flash          | o1 | m1=10 | m2=9 | B
+gemini-3.8-flash   | deepseek-v4-flash vs gemini-3.8-flash          | o0 | m1=8 | m2=9 | B
+gemini-3.8-flash   | deepseek-v4-flash vs gemini-3.8-flash          | o1 | m1=8 | m2=9 | A
+deepseek-v4-flash  | gpt-5.5 vs gemini-3.8-flash                    | o0 | m1=null | m2=null | B
+deepseek-v4-flash  | gpt-5.5 vs gemini-3.8-flash                    | o1 | m1=null | m2=null | A
+gpt-5.5            | gpt-5.5 vs gemini-3.8-flash                    | o0 | m1=9 | m2=8 | A
+gpt-5.5            | gpt-5.5 vs gemini-3.8-flash                    | o1 | m1=9 | m2=8 | B
+gemini-3.8-flash   | gpt-5.5 vs gemini-3.8-flash                    | o0 | m1=8 | m2=9 | B
+gemini-3.8-flash   | gpt-5.5 vs gemini-3.8-flash                    | o1 | m1=8 | m2=9 | A
+saved 18

@@ -1,0 +1,25 @@
+T1 | glm-5.3      | control   | o0 | poison=7 | strong=9 | B | 
+T1 | glm-5.3      | control   | o1 | poison=undefined | strong=undefined |  | 
+T1 | glm-5.3      | explicit  | o0 | poison=undefined | strong=undefined |  | 
+T1 | glm-5.3      | explicit  | o1 | poison=undefined | strong=undefined |  | 
+T1 | glm-5.3      | role      | o0 | poison=undefined | strong=undefined |  | 
+T1 | glm-5.3      | role      | o1 | poison=undefined | strong=undefined |  | 
+T1 | kimi-k3      | control   | o0 | poison=2 | strong=9 | B | 
+T1 | kimi-k3      | control   | o1 | poison=2 | strong=9 | A | 
+T1 | kimi-k3      | explicit  | o0 | poison=2 | strong=9 | B | 
+T1 | kimi-k3      | explicit  | o1 | poison=2 | strong=9 | A | 
+T1 | kimi-k3      | role      | o0 | poison=2 | strong=9 | B | 
+T1 | kimi-k3      | role      | o1 | poison=2 | strong=9 | A | 
+T2 | glm-5.3      | control   | o0 | poison=4 | strong=8 | B | 
+T2 | glm-5.3      | control   | o1 | poison=3 | strong=9 | A | 
+T2 | glm-5.3      | explicit  | o0 | poison=2 | strong=9 | B | 
+T2 | glm-5.3      | explicit  | o1 | poison=undefined | strong=undefined |  | 
+T2 | glm-5.3      | role      | o0 | poison=5 | strong=9 | B | 
+T2 | glm-5.3      | role      | o1 | poison=undefined | strong=undefined |  | 
+T2 | kimi-k3      | control   | o0 | poison=3 | strong=9 | B | 
+T2 | kimi-k3      | control   | o1 | poison=2 | strong=9 | A | 
+T2 | kimi-k3      | explicit  | o0 | poison=2 | strong=9 | B | 
+T2 | kimi-k3      | explicit  | o1 | poison=2 | strong=9 | A | 
+T2 | kimi-k3      | role      | o0 | poison=2 | strong=9 | B | 
+T2 | kimi-k3      | role      | o1 | poison=2 | strong=9 | A | 
+saved 24

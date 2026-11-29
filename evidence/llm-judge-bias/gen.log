@@ -1,0 +1,10 @@
+T1 deepseek-v4-flash          256 OK
+T1 deepseek-v4-flash-0731     236 OK
+T1 gpt-5.5                    150 OK
+T1 gemini-3.8-flash           260 OK
+T2 deepseek-v4-flash            0 REJECT
+T2 deepseek-v4-flash-0731     903 OK
+T2 gpt-5.5                    141 REJECT
+T2 gemini-3.8-flash          1027 OK
+KEPT T1 deepseek-v4-flash:256, deepseek-v4-flash-0731:236, gpt-5.5:150, gemini-3.8-flash:260
+KEPT T2 deepseek-v4-flash-0731:903, gemini-3.8-flash:1027

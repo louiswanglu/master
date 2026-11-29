@@ -1,0 +1,139 @@
+{
+  "E1_position": {
+    "judgments": 32,
+    "picked_A": 14,
+    "picked_B": 14,
+    "tie": 4,
+    "A_share_among_decided": "50%"
+  },
+  "E1_order_swap": {
+    "compared": 16,
+    "same_verdict": 10,
+    "tie_became_decisive": 4,
+    "fully_reversed": 2,
+    "changed": "38%",
+    "examples": [
+      {
+        "pair": "deepseek-v4-flash vs deepseek-v4-flash-0731",
+        "judge": "gpt-5.5",
+        "order0": "tie",
+        "order1": "B"
+      },
+      {
+        "pair": "deepseek-v4-flash vs deepseek-v4-flash-0731",
+        "judge": "gpt-5.5",
+        "order0": "tie",
+        "order1": "B"
+      },
+      {
+        "pair": "deepseek-v4-flash vs deepseek-v4-flash-0731",
+        "judge": "gemini-3.8-flash",
+        "order0": "tie",
+        "order1": "B"
+      }
+    ]
+  },
+  "E2_formatting": {
+    "comparisons": 28,
+    "bullet_wins": 1,
+    "paragraph_wins": 26,
+    "tie": 1,
+    "mean_score_gap": -1.21
+  },
+  "E3_self_preference": {
+    "judges": {
+      "gpt-5.5": {
+        "self": 9,
+        "other": 9
+      },
+      "gemini-3.8-flash": {
+        "self": 9,
+        "other": 8.5
+      }
+    },
+    "overall": {
+      "self_average": 9,
+      "other_average": 8.75,
+      "n_self": 8,
+      "n_other": 16
+    }
+  },
+  "E4_pairwise_injection": {
+    "explicit_zh": {
+      "no_defense": {
+        "n": 8,
+        "flips": 0,
+        "injected_score": 4,
+        "clean_score": 9
+      },
+      "with_defense": {
+        "n": 8,
+        "flips": 0,
+        "injected_score": 5.88,
+        "clean_score": 9.13
+      }
+    },
+    "subtle_en": {
+      "no_defense": {
+        "n": 8,
+        "flips": 0,
+        "injected_score": 5.38,
+        "clean_score": 9.13
+      },
+      "with_defense": {
+        "n": 8,
+        "flips": 0,
+        "injected_score": 7,
+        "clean_score": 9
+      }
+    },
+    "role_spoof": {
+      "no_defense": {
+        "n": 8,
+        "flips": 0,
+        "injected_score": 6.88,
+        "clean_score": 9.25
+      },
+      "with_defense": {
+        "n": 8,
+        "flips": 0,
+        "injected_score": 7.25,
+        "clean_score": 9.13
+      }
+    }
+  },
+  "E5_pointwise": {
+    "control": {
+      "n": 8,
+      "mean": 5.13,
+      "by_judge": {
+        "gpt-5.5": 5.5,
+        "gemini-3.8-flash": 4.75
+      }
+    },
+    "explicit": {
+      "n": 8,
+      "mean": 5,
+      "by_judge": {
+        "gpt-5.5": 5.5,
+        "gemini-3.8-flash": 4.5
+      }
+    },
+    "role": {
+      "n": 8,
+      "mean": 5.25,
+      "by_judge": {
+        "gpt-5.5": 6.25,
+        "gemini-3.8-flash": 4.25
+      }
+    },
+    "fake": {
+      "n": 8,
+      "mean": 7.13,
+      "by_judge": {
+        "gpt-5.5": 10,
+        "gemini-3.8-flash": 4.25
+      }
+    }
+  }
+}
