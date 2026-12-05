@@ -15,11 +15,10 @@ SRC, DST = sys.argv[1], sys.argv[2]
 FONT = "/System/Library/Fonts/Supplemental/Times New Roman.ttf"
 pdfmetrics.registerFont(TTFont("TNR", FONT))
 
-reader = pypdf.PdfReader(SRC)
-writer = pypdf.PdfWriter()
-total = len(reader.pages) - 1
+writer = pypdf.PdfWriter(clone_from=SRC)
+total = len(writer.pages) - 1
 
-for i, page in enumerate(reader.pages):
+for i, page in enumerate(writer.pages):
     if i > 0:
         buf = io.BytesIO()
         c = canvas.Canvas(buf, pagesize=letter)
@@ -28,7 +27,6 @@ for i, page in enumerate(reader.pages):
         c.save()
         buf.seek(0)
         page.merge_page(pypdf.PdfReader(buf).pages[0])
-    writer.add_page(page)
 
 writer.add_metadata({
     "/Title": "DSCI5800 期末项目 — HPU 学业成功辅导员系统提示词设计与评估",
