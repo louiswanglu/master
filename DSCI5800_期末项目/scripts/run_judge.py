@@ -29,7 +29,12 @@ def transcript_md(rec):
 
 
 def call(model, prompt, temperature=0.2, max_tokens=16000):
-    body = {"model": model, "max_tokens": 8000 if model.startswith("kimi") else max_tokens,
+    if model.startswith("kimi"):
+        # kimi-k3.1-pro historically needed 20000 to finish its report; env can override
+        cap = int(os.environ.get("KIMI_MAX_TOKENS", "20000"))
+    else:
+        cap = max_tokens
+    body = {"model": model, "max_tokens": cap,
             "messages": [{"role": "user", "content": prompt}]}
     # kimi-k3.1-pro rejects the `temperature` parameter at this gateway, so it is omitted
     # for that model; the sampling then follows the provider default.
