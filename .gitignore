@@ -23,3 +23,6 @@ idphoto/tools/fgmask
 # 结论文件（results_*.json、summary.json）和脚本、日志保留。
 evidence/llm-judge-bias/raw/
 
+
+# ===== DSH 本地代码索引（本机缓存，可由工具重建） =====
+.dsh/
